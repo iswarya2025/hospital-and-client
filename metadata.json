@@ -1,0 +1,5 @@
+{
+  "name": "Ship Route IO",
+  "description": "A comprehensive dashboard for ship routing optimization, providing live tracking, route planning, weather insights, and fuel monitoring to enhance maritime operational efficiency and safety.",
+  "requestFramePermissions": []
+}
